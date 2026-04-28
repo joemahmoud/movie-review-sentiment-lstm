@@ -1,0 +1,62 @@
+IMDB Sentiment Analyzer — Project Description
+==============================================
+
+Project Title: IMDB Movie Review Sentiment Analyzer
+Tech Stack: Python, LSTM (Keras/TensorFlow), NLTK, Streamlit
+Dataset: IMDB 50K Movie Reviews
+
+---
+
+OVERVIEW
+--------
+This project is a Natural Language Processing (NLP) application that analyzes the sentiment
+of movie reviews. Given any text review, the model predicts whether the sentiment is
+Positive or Negative, along with a confidence score.
+
+This project was built as a personal learning and training exercise to practice
+deep learning, NLP preprocessing, and deploying ML models as interactive web apps.
+
+---
+
+WHAT THE PROJECT DOES
+----------------------
+- Accepts a movie review as input (typed or from provided examples)
+- Cleans and preprocesses the text (lowercasing, removing HTML tags, stopwords removal, lemmatization)
+- Passes the processed text through a trained LSTM neural network
+- Outputs the predicted sentiment (Positive / Negative) with a confidence percentage
+
+---
+
+MODEL ARCHITECTURE
+------------------
+- Embedding Layer
+- LSTM Layer (64 units)
+- Dense Output Layer (sigmoid activation)
+- Trained on 50,000 IMDB movie reviews
+- Test Accuracy: ~88%
+
+---
+
+PROJECT FILES
+-------------
+- exe_project5.ipynb  : Jupyter Notebook — data loading, preprocessing, model training, saving
+- app.py              : Streamlit web app — loads the trained model and serves predictions
+- lstm_imdb_model.h5  : Saved trained LSTM model
+- tokenizer.pkl       : Saved tokenizer (fitted on training data)
+
+---
+
+KEY SKILLS PRACTICED
+---------------------
+- NLP text preprocessing with NLTK (tokenization, stopwords, lemmatization)
+- Building and training LSTM models with Keras/TensorFlow
+- Saving and loading ML models (HDF5 + Pickle)
+- Building interactive web UIs with Streamlit
+- End-to-end ML pipeline: raw data → trained model → deployed app
+
+---
+
+NOTE
+----
+This project was developed purely for learning and self-improvement purposes.
+It represents hands-on practice with deep learning and NLP concepts.
